@@ -1,6 +1,6 @@
 <div align="center">
 
-# Foldline
+# Foldline: HTML canvas to MP4 on a Mac
 
 **Render HTML canvas animations to MP4, fast, on a Mac.**<br>
 With the full lemo-opuscar library of 66 film styles made in code,<br>
